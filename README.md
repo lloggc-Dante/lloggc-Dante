@@ -7,7 +7,7 @@
 
 <p align="center">
   <img src="assets/night.jpg" width="85%" alt="夜色里，五个人站在暖黄色的街灯下"><br>
-  <sub>˚₊‧  今晚的路灯是蜂蜜色的  ‧₊˚</sub>
+  <sub>˚₊‧  Oh my oh my God 예상했어 나  ‧₊˚</sub>
 </p>
 
 <h3 align="center">🍓 最近做的小东西</h3>
