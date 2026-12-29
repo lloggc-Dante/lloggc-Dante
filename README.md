@@ -1,11 +1,14 @@
 <img src="assets/dante.png" width="100%" alt="五个卡通小人围着粉色的 Dante 字样飞翔">
 
 <p align="center">
-  嗨呀，欢迎来串门 ฅ՞•ﻌ•՞ฅ<br>
-  我是 Dante，在深圳大学读 EE 本科，偶尔写点自己用得上的小工具。
+  <strong>嗨呀，我是 Dante，欢迎来串门 ฅ՞•ﻌ•՞ฅ</strong><br>
+  在深圳大学读 EE 本科，课余喜欢捣鼓桌面小工具。
 </p>
 
-
+<p align="center">
+  写代码的灵感经常来自一句「这里能不能少点两下？」<br>
+  于是打开编辑器，用 TypeScript 和 Vue 把想法做出来。<br>
+  为了省下两次点击，倒是很乐意多花点时间挑个可爱的图标。
 </p>
 
 <h3 align="center">🍓 最近做的小东西</h3>
