@@ -1,4 +1,4 @@
-<img src="assets/hello.png" width="100%" alt="I'm Dante! 戴着粉色蝴蝶结的小兔子">
+<img src="assets/dante.png" width="100%" alt="五个卡通小人围着粉色的 Dante 字样飞翔">
 
 <p align="center">
   嗨呀，欢迎来串门 ฅ՞•ﻌ•՞ฅ<br>
