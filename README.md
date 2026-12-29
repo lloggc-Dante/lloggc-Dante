@@ -5,8 +5,6 @@
   我是 Dante，在深圳大学读 EE 本科，偶尔写点自己用得上的小工具。
 </p>
 
-<p align="center">
-  <img src="assets/night.jpg" width="85%" alt="夜色里，五个人站在暖黄色的街灯下"><br>
   <sub>˚₊‧  Oh my oh my God 예상했어 나  ‧₊˚</sub>
 </p>
 
