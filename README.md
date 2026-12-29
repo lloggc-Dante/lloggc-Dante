@@ -1,19 +1,21 @@
-![Dante · @lloggc-Dante · 深圳大学 EE](assets/signal.png)
+<img src="assets/hello.png" width="100%" alt="I'm Dante! 戴着粉色蝴蝶结的小兔子">
 
-## 你好，我是 Dante 👋
+<p align="center">
+  嗨呀，欢迎来串门 ฅ՞•ﻌ•՞ฅ<br>
+  我是 Dante，在深圳大学读 EE 本科，偶尔写点自己用得上的小工具。
+</p>
 
-我在深圳大学读 EE 本科，平时写桌面应用和插件，解决自己用电脑时遇到的小麻烦。
+<p align="center">
+  <img src="assets/night.jpg" width="85%" alt="夜色里，五个人站在暖黄色的街灯下"><br>
+  <sub>˚₊‧  今晚的路灯是蜂蜜色的  ‧₊˚</sub>
+</p>
 
-比如，记一条待办能不能少切一次窗口？删掉一段对话，磁盘上的记录也能一起清掉吗？这两个问题，后来各自变成了一个项目。
+<h3 align="center">🍓 最近做的小东西</h3>
 
-### [轻待办 ↗](https://github.com/lloggc-Dante/windows-todo)
+<p align="center">
+  <strong><a href="https://github.com/lloggc-Dante/windows-todo">轻待办</a></strong> 是我给 Windows 桌面做的一张小便签。<br>
+  想到什么就随手记下来，做完一件，打个小勾。<br>
+  不用注册，断网也能用，清单就留在自己的电脑里。
+</p>
 
-在 Windows 桌面贴片上直接记下任务、勾选完成。需要整理清单时再打开主窗口。应用可以离线使用，备注和完成历史都留在本机。
-
-`TypeScript`　`Vue`　`Electron`　`WPF`　`SQLite`
-
-### [DSH 会话管理 ↗](https://github.com/lloggc-Dante/dsh-conversation-manager)
-
-给 DeepSeek Harness 侧栏的「…」菜单加上删除选项。归档会隐藏对话，删除则会连同磁盘上的会话数据一起清除。
-
-`JavaScript`　`DeepSeek Harness`
+<p align="center">₊˚⊹ ♡ 谢谢你来玩，祝你今天也有好事发生 ♡ ⊹˚₊</p>
