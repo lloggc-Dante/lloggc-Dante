@@ -5,7 +5,7 @@
   我是 Dante，在深圳大学读 EE 本科，偶尔写点自己用得上的小工具。
 </p>
 
-  <sub>˚₊‧  Oh my oh my God 예상했어 나  ‧₊˚</sub>
+
 </p>
 
 <h3 align="center">🍓 最近做的小东西</h3>
